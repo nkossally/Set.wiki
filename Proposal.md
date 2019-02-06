@@ -6,6 +6,7 @@ The object of each round of Set is to find a ‘set’ of three cards from twelv
 1. Symbol: ovals, squiggles, or diamonds. 
 1. Number: one, two, or three symbols. 
 1. Shading: solid, open, or striped.
+
 In the example set below, each card has a different color, symbol, number and shading variation.
  
 ![](https://amiealbrecht.files.wordpress.com/2016/05/set-cards-01.jpg?w=349&h=156)

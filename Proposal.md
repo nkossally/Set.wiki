@@ -10,10 +10,7 @@ In the example below, a set can have the same color for each card (green), the s
 ![](https://amiealbrecht.files.wordpress.com/2016/05/set-cards-01.jpg?w=349&h=156)
 Functionality & MVP
 In Set, users will be able to:
-•	 Select three cards they would like to submit as potential sets.
-•	 Select squares to be alive in the initial state
-•	 Choose from preset demo initial states
-•	 Toggle between square, triangular and hexagonal grids with corresponding rule sets
+•	 Select three cards they would like to submit as potential sets. If the selection is a ‘set,’ then the three selections will be replaced with three more cards. Game ends after ten ‘sets’ are submitted.
 In addition, this project will include:
 •	 An About modal describing the rules of the game
 •	 A production README

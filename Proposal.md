@@ -5,8 +5,8 @@ The object of each round of Set is to find a ‘set’ of three cards from twelv
 1. Color: red, green, or blue. 
 1. Symbol: ovals, squiggles, or diamonds. 
 1. Number: one, two, or three symbols. 
-1. Shading: solid, open, or striped. 
-In the example below, a set can have the same color for each card (green), the same symbol (diamond), a different number on each, and different shading for each. 
+1. Shading: solid, open, or striped.
+In the example set below, each card has a different color, symbol, number and shading variation. 
 ![](https://amiealbrecht.files.wordpress.com/2016/05/set-cards-01.jpg?w=349&h=156)
 ## Functionality & MVP
 In Set, users will be able to:

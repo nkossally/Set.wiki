@@ -1,1 +1,1 @@
-Welcome to the Set wiki!
+[Proposal](https://github.com/nkossally/Set/wiki/Proposal)

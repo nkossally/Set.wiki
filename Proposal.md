@@ -12,23 +12,23 @@ In the example below, a set can have the same color for each card (green), the s
 In Set, users will be able to:
 1. Select three cards they would like to submit as potential sets. If the selection is a ‘set,’ then the three selections will be replaced with three more cards. Game ends after ten ‘sets’ are submitted.
 In addition, this project will include:
-•	 An About modal describing the rules of the game
-•	 A production README
+* •	 An About modal describing the rules of the game
+* •	 A production README
 
 ## Wireframes
 This app will consist of a single screen with a game board, an About modal, and links to my GitHub and LinkedIn accounts. On the left of the board will be a button to click in order to read the rules.
 
 ## Architecture and Technologies
 This project will be implemented with the following technologies:
-•	JavaScript for game logic,
-•	Canvas for effects rendering,
-•	Webpack to bundle js files.
+* •	JavaScript for game logic,
+* •	Canvas for effects rendering,
+* •	Webpack to bundle js files.
 This project will have an entry file, a board.js file to manage the three by four grid of face up cards, and a game.js file that handle game setup and logic (populating the board and evaluating whether a user’s selection is a legitimate set).
 
 ## Implementation Timeline
-Day 1: Get webpack running. Write a basic entry file.
-Day 2: Write board.js.
-Day 3: Style the board. Add animations, like a moving dotted line border on selected cards. 
+* Day 1: Get webpack running. Write a basic entry file.
+* Day 2: Write board.js.
+* Day 3: Style the board. Add animations, like a moving dotted line border on selected cards. 
 
 ## Bonus
 Miniatures of previous sets displayed next to the board.
